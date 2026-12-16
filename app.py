@@ -37,7 +37,7 @@ DB_CONFIG = dict(
     user=os.getenv('DB_USER', 'flaskuser'),
     password=os.getenv('DB_PASSWORD', 'admin'),
     host=os.getenv('DB_HOST', 'localhost'),
-    database=os.getenv('DB_NAME', 'flaskdb'),
+    database=os.getenv('DB_NAME', 'salondb'),
 )
 
 OPEN_TIME = (9, 0)     # salon opens 09:00
